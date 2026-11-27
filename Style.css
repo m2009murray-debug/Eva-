@@ -1,0 +1,143 @@
+/* General Reset & Typography */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff9fa;
+    color: #4a3b3e;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #b5485d;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+/* Hero Section & Big Picture */
+.hero {
+    padding: 60px 0 40px;
+}
+
+.title {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #8c6d73;
+    margin-bottom: 40px;
+}
+
+.big-photo-frame {
+    width: 100%;
+    max-width: 650px;
+    height: 750px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(181, 72, 93, 0.15);
+}
+
+.big-photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 12px;
+    display: block;
+}
+
+/* Love Note Section */
+.love-note {
+    padding: 60px 0;
+}
+
+.love-note h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.love-note p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    color: #5e4b4f;
+}
+
+/* Memories / Cards Section */
+.memories {
+    padding: 40px 0 80px;
+}
+
+.memories h2 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #ffffff;
+    padding: 30px 25px;
+    border-radius: 16px;
+    flex: 1 1 280px;
+    box-shadow: 0 10px 25px rgba(181, 72, 93, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card .icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #755e63;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #ffeef2;
+    color: #8c6d73;
+    font-size: 0.95rem;
+}
+
+/* Responsive adjustments for mobile phones */
+@media (max-width: 768px) {
+    .title {
+        font-size: 2.2rem;
+    }
+    .big-photo-frame {
+        height: 480px;
+    }
+}
+
